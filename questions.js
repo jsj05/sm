@@ -5237,6 +5237,613 @@ window.ANATOMIE_DATA = {
    ]
   },
   {
+   "id": "resit2021",
+   "label": "Resit Exam 2021",
+   "source": "18 of 24 MC questions (off-syllabus ones removed; open Popeyes case questions not included) · official answer key",
+   "rev": 1,
+   "questions": [
+    {
+     "num": 1,
+     "qid": "R21-01",
+     "stem": "The technological segment of environmental analysis includes ____.",
+     "options": [
+      {
+       "l": "a",
+       "t": "institutions and activities involved with creating new knowledge and translating that knowledge into new outputs"
+      },
+      {
+       "l": "b",
+       "t": "the determination of when machinery will need to be replaced in a given firm"
+      },
+      {
+       "l": "c",
+       "t": "the need for new technology in order for a firm to gain a competitive advantage"
+      },
+      {
+       "l": "d",
+       "t": "the determination of when a firm's technology will allow that firm to dominate a given market"
+      }
+     ],
+     "correct": [
+      "a"
+     ],
+     "note": "Already in the app as Resit (older) Q14 – not repeated in learning mode.",
+     "topic": "t_l1",
+     "kind": "concept",
+     "fmt": "blank",
+     "explanation": "The technological segment of the macro environment covers the institutions and activities that create new knowledge and turn it into new products, processes and materials. The other options are firm-internal issues.",
+     "source": "Volberda et al. (2024), Ch. 4 – PESTEL; Lecture 1",
+     "origin": "Resit 2021",
+     "noLearn": true
+    },
+    {
+     "num": 3,
+     "qid": "R21-03",
+     "stem": "The types of isomorphism exhibited by firms include all EXCEPT?",
+     "options": [
+      {
+       "l": "a",
+       "t": "Coercive"
+      },
+      {
+       "l": "b",
+       "t": "Absorptive"
+      },
+      {
+       "l": "c",
+       "t": "Normative"
+      },
+      {
+       "l": "d",
+       "t": "Mimetic"
+      }
+     ],
+     "correct": [
+      "b"
+     ],
+     "note": "",
+     "topic": "t_l5",
+     "kind": "concept",
+     "fmt": "except",
+     "explanation": "Institutional theory distinguishes coercive (regulation), normative (professional norms) and mimetic (imitation) isomorphism. 'Absorptive' comes from absorptive capacity, a learning-theory concept.",
+     "source": "Volberda et al. (2024), Ch. 17 – institutional theory; Lecture 5",
+     "origin": "Resit 2021"
+    },
+    {
+     "num": 4,
+     "qid": "R21-04",
+     "stem": "Monitoring by shareholders is usually accomplished through ____.",
+     "options": [
+      {
+       "l": "a",
+       "t": "management consultants"
+      },
+      {
+       "l": "b",
+       "t": "government auditors"
+      },
+      {
+       "l": "c",
+       "t": "the firm's top managers"
+      },
+      {
+       "l": "d",
+       "t": "the board of directors"
+      }
+     ],
+     "correct": [
+      "d"
+     ],
+     "note": "",
+     "topic": "t_l4",
+     "kind": "concept",
+     "fmt": "blank",
+     "explanation": "The board of directors is elected to act in the owners' interests by formally monitoring and controlling top management. Top managers are the ones being monitored.",
+     "source": "Volberda et al. (2024), Ch. 3 – board of directors; Lecture 4",
+     "origin": "Resit 2021"
+    },
+    {
+     "num": 7,
+     "qid": "R21-07",
+     "stem": "____ ambidexterity finds an organizational unit alternating between long periods of exploitation and short bursts of exploration.",
+     "options": [
+      {
+       "l": "a",
+       "t": "Contextual"
+      },
+      {
+       "l": "b",
+       "t": "Structural"
+      },
+      {
+       "l": "c",
+       "t": "Cyclical"
+      },
+      {
+       "l": "d",
+       "t": "Reciprocal"
+      }
+     ],
+     "correct": [
+      "c"
+     ],
+     "note": "",
+     "topic": "t_l5",
+     "kind": "concept",
+     "fmt": "blank",
+     "explanation": "Cyclical ambidexterity = sequential pursuit of exploitation and exploration within the same unit over time. Contextual = simultaneous in the same unit, structural = simultaneous in separate units, reciprocal = sequential across hierarchical levels or functions.",
+     "source": "Volberda et al. (2024), Ch. 17 – balancing modes; Lecture 5",
+     "origin": "Resit 2021"
+    },
+    {
+     "num": 8,
+     "qid": "R21-08",
+     "stem": "Flashfash has pioneered \"cheap chic\" in clothing apparel. Flashfash offers current and desirable fashion goods at relatively low prices. To implement the strategy, Flashfash uses sophisticated designers and effective means of managing costs. Flashfash can design and begin manufacturing a new fashion in only three weeks. These are all characteristics of the ____ business-level strategy?",
+     "options": [
+      {
+       "l": "a",
+       "t": "cost leadership"
+      },
+      {
+       "l": "b",
+       "t": "differentiation"
+      },
+      {
+       "l": "c",
+       "t": "integrated cost leadership/differentiation"
+      },
+      {
+       "l": "d",
+       "t": "stuck-in-the-middle"
+      }
+     ],
+     "correct": [
+      "c"
+     ],
+     "note": "Already in the app as Mock 2024-25 Q13 – not repeated in learning mode.",
+     "topic": "t_l3",
+     "kind": "situational",
+     "fmt": "blank",
+     "explanation": "Desirable design (differentiation) combined with low prices and tight cost management is the integrated cost leadership/differentiation strategy (hybrid positioning, best-cost provider). Same idea as Mock 2024-25 Q13.",
+     "source": "Volberda et al. (2024), Ch. 10 – hybrid positioning; Lecture 3",
+     "origin": "Resit 2021",
+     "noLearn": true
+    },
+    {
+     "num": 9,
+     "qid": "R21-09",
+     "stem": "According to the article written by Porter (1996), managers should configure activities in such ways that they are integrally related and can't be imitated without significant trade-offs. This is most precisely a description of ____.",
+     "options": [
+      {
+       "l": "a",
+       "t": "operational effectiveness"
+      },
+      {
+       "l": "b",
+       "t": "strategic positioning"
+      },
+      {
+       "l": "c",
+       "t": "activity fit"
+      },
+      {
+       "l": "d",
+       "t": "the value chain approach"
+      }
+     ],
+     "correct": [
+      "c"
+     ],
+     "note": "",
+     "topic": "t_l2",
+     "kind": "concept",
+     "fmt": "blank",
+     "explanation": "Fit among activities makes a strategy hard to copy: rivals would have to imitate the whole interlocking system, not single activities. The book distinguishes first-order (consistency), second-order (reinforcing) and third-order fit (optimization of effort).",
+     "source": "Volberda et al. (2024), Ch. 8 – linkages and activity fit; Ch. 1 (Porter, 1996); Lecture 2",
+     "origin": "Resit 2021"
+    },
+    {
+     "num": 12,
+     "qid": "R21-12",
+     "stem": "FuturisticCo. assigned a new CEO who wants to give a new direction to the company to improve its internal processes. However, the new CEO struggles a lot to move the company into a new direction as there are not enough resources to explore new opportunities for the company. How is this phenomenon called?",
+     "options": [
+      {
+       "l": "a",
+       "t": "Isomorphism"
+      },
+      {
+       "l": "b",
+       "t": "Organizational inertia"
+      },
+      {
+       "l": "c",
+       "t": "Organizational slack"
+      },
+      {
+       "l": "d",
+       "t": "Absorptive capacity"
+      }
+     ],
+     "correct": [
+      "c"
+     ],
+     "note": "",
+     "topic": "t_l5",
+     "kind": "situational",
+     "fmt": "single",
+     "explanation": "The stem points to missing spare resources for exploration. In behavioural theory, strategic renewal is driven by organizational slack (excess resources) that can be allocated to new capabilities; without slack, renewal stalls. Organizational inertia (resistance to change) is the main alternative reading.",
+     "source": "Volberda et al. (2024), Ch. 17 – behavioural theory, slack; Lecture 5",
+     "origin": "Resit 2021"
+    },
+    {
+     "num": 13,
+     "qid": "R21-13",
+     "stem": "Competencies can turn into core rigidities when companies ____.",
+     "options": [
+      {
+       "l": "a",
+       "t": "become too reliant on external resources"
+      },
+      {
+       "l": "b",
+       "t": "fully integrate internal and external resources"
+      },
+      {
+       "l": "c",
+       "t": "become unwilling to adjust to external changes"
+      },
+      {
+       "l": "d",
+       "t": "lose their ability to learn and end up trapped with what mattered in the past"
+      }
+     ],
+     "correct": [
+      "d"
+     ],
+     "note": "",
+     "topic": "t_l2",
+     "kind": "concept",
+     "fmt": "blank",
+     "explanation": "Core rigidities arise when a firm depends too much on competencies that brought past success and stops renewing them. It is a learning trap rooted in the past, not simple unwillingness.",
+     "source": "Volberda et al. (2024), Ch. 8 – core competencies and core rigidities; Lecture 5",
+     "origin": "Resit 2021"
+    },
+    {
+     "num": 14,
+     "qid": "R21-14",
+     "stem": "One example of an open innovation principle is?",
+     "options": [
+      {
+       "l": "a",
+       "t": "The smart people in our field work for us"
+      },
+      {
+       "l": "b",
+       "t": "If we create the most and best in the industry, we will win"
+      },
+      {
+       "l": "c",
+       "t": "If we discover it ourselves, we will get it to market first"
+      },
+      {
+       "l": "d",
+       "t": "If we make the best use of internal and external ideas, we will win"
+      }
+     ],
+     "correct": [
+      "d"
+     ],
+     "note": "",
+     "topic": "t_l5",
+     "kind": "concept",
+     "fmt": "single",
+     "explanation": "Open innovation (Chesbrough) relies on knowledge flows across the firm's boundaries: combine internal and external ideas. The other three are closed-innovation principles.",
+     "source": "Volberda et al. (2024), Ch. 15 – open innovation, crowdsourcing; Lecture 5",
+     "origin": "Resit 2021"
+    },
+    {
+     "num": 15,
+     "qid": "R21-15",
+     "stem": "Ikea offers young customers a selection of home furnishings featuring good design, function, and acceptable quality at low prices. Ikea is using which business level strategy?",
+     "options": [
+      {
+       "l": "a",
+       "t": "Cost leadership"
+      },
+      {
+       "l": "b",
+       "t": "Focused cost leadership"
+      },
+      {
+       "l": "c",
+       "t": "Differentiation"
+      },
+      {
+       "l": "d",
+       "t": "Focused differentiation"
+      }
+     ],
+     "correct": [
+      "b"
+     ],
+     "note": "",
+     "topic": "t_l3",
+     "kind": "situational",
+     "fmt": "single",
+     "explanation": "IKEA serves a narrow target (customers willing to assemble furniture themselves for lower prices) with a low-cost offer: focused cost leadership. The book uses IKEA as its example of this strategy.",
+     "source": "Volberda et al. (2024), Ch. 10 – focus strategies (IKEA example); Lecture 3",
+     "origin": "Resit 2021"
+    },
+    {
+     "num": 16,
+     "qid": "R21-16",
+     "stem": "When an existing firm creates a new venture or develops an innovation, it is said to be engaging in ____.",
+     "options": [
+      {
+       "l": "a",
+       "t": "entrepreneurial revitalization"
+      },
+      {
+       "l": "b",
+       "t": "transformational leadership"
+      },
+      {
+       "l": "c",
+       "t": "R&D"
+      },
+      {
+       "l": "d",
+       "t": "corporate entrepreneurship"
+      }
+     ],
+     "correct": [
+      "d"
+     ],
+     "note": "",
+     "topic": "t_l5",
+     "kind": "concept",
+     "fmt": "blank",
+     "explanation": "Corporate entrepreneurship is entrepreneurship within an established company: creating new ventures or innovations from inside the firm.",
+     "source": "Volberda et al. (2024), Ch. 15 – corporate entrepreneurship; Lecture 5",
+     "origin": "Resit 2021"
+    },
+    {
+     "num": 19,
+     "qid": "R21-19",
+     "stem": "Tangible resources include ____.",
+     "options": [
+      {
+       "l": "a",
+       "t": "assets that are people-dependent such as know-how"
+      },
+      {
+       "l": "b",
+       "t": "stock of technology"
+      },
+      {
+       "l": "c",
+       "t": "organizational culture"
+      },
+      {
+       "l": "d",
+       "t": "a firm's reputation"
+      }
+     ],
+     "correct": [
+      "b"
+     ],
+     "note": "Already in the app as Resit (older) Q7 – not repeated in learning mode.",
+     "topic": "t_l2",
+     "kind": "concept",
+     "fmt": "blank",
+     "explanation": "Know-how, culture and reputation are intangible. Stock of technology (e.g., technological artefacts) is the tangible option. Same question as in the older resit.",
+     "source": "Volberda et al. (2024), Ch. 8 – tangible vs. intangible resources; Lecture 2",
+     "origin": "Resit 2021",
+     "noLearn": true
+    },
+    {
+     "num": 20,
+     "qid": "R21-20",
+     "stem": "The Greenleaf Academy of Fine Arts states in its brochure that \"Greenleaf intends to become the dominant institution in the nation teaching traditional aesthetic values in traditional artistic media targeting both traditional and non-traditional students\". This pronouncement is most precisely a statement of organizational ____.",
+     "options": [
+      {
+       "l": "a",
+       "t": "values"
+      },
+      {
+       "l": "b",
+       "t": "mission"
+      },
+      {
+       "l": "c",
+       "t": "vision"
+      },
+      {
+       "l": "d",
+       "t": "culture"
+      }
+     ],
+     "correct": [
+      "b"
+     ],
+     "note": "",
+     "topic": "t_l1",
+     "kind": "situational",
+     "fmt": "blank",
+     "explanation": "The official key says mission. The statement specifies what the academy does (teaching traditional aesthetic values in traditional media) and for whom (traditional and non-traditional students) – the core of a mission: what is our business and whom do we serve. The words 'intends to become the dominant institution' sound like a vision, which is why C is the tempting distractor. Exam tip: once a statement names the activity and the target customers, read it as a mission.",
+     "source": "Volberda et al. (2024), Ch. 2 – mission and vision; Lecture 1",
+     "origin": "Resit 2021",
+     "reviewFlag": "Official key says mission, although “intends to become the dominant institution” sounds like a vision."
+    },
+    {
+     "num": 21,
+     "qid": "R21-21",
+     "stem": "In 2012 Apple acquired AuthenTec, a company that makes the touch ID fingerprint sensors for previous generations of iPhones. How is this strategic move called?",
+     "options": [
+      {
+       "l": "a",
+       "t": "Vertical integration"
+      },
+      {
+       "l": "b",
+       "t": "Horizontal integration"
+      },
+      {
+       "l": "c",
+       "t": "Multipoint competition"
+      },
+      {
+       "l": "d",
+       "t": "Customization"
+      }
+     ],
+     "correct": [
+      "a"
+     ],
+     "note": "",
+     "topic": "t_l4",
+     "kind": "situational",
+     "fmt": "single",
+     "explanation": "AuthenTec supplied a component for Apple's products. Buying a supplier means moving into an earlier stage of the value chain: (backward) vertical integration.",
+     "source": "Volberda et al. (2024), Ch. 11 – vertical integration; Lecture 4",
+     "origin": "Resit 2021"
+    },
+    {
+     "num": 22,
+     "qid": "R21-22",
+     "stem": "Value chain analysis is a tool used to ____.",
+     "options": [
+      {
+       "l": "a",
+       "t": "analyze a firm's external environment for value-creating opportunities"
+      },
+      {
+       "l": "b",
+       "t": "analyze a firm's primary and support activities in isolation from influences of the external environment"
+      },
+      {
+       "l": "c",
+       "t": "understand the parts/activities of the firm that create value and those that do not"
+      },
+      {
+       "l": "d",
+       "t": "identify the firm's core competencies in each of the primary activities of the firm"
+      }
+     ],
+     "correct": [
+      "c"
+     ],
+     "note": "",
+     "topic": "t_l2",
+     "kind": "concept",
+     "fmt": "blank",
+     "explanation": "Value chain analysis shows where value is created or lost in the firm's activities, so it can decide what to emphasize, de-emphasize or outsource.",
+     "source": "Volberda et al. (2024), Ch. 8 – Porter's value chain; Lecture 2",
+     "origin": "Resit 2021"
+    },
+    {
+     "num": 23,
+     "qid": "R21-23",
+     "stem": "The early days of Apple Computer involved the legend of three kids (Steve Jobs, Steve Wozniak and Ronald Wayne) in a garage inventing a computer and then building a company where the old corporate rules were scrapped, but which also fostered chaos and conflict. This could be described as an example of ____.",
+     "options": [
+      {
+       "l": "a",
+       "t": "ossification"
+      },
+      {
+       "l": "b",
+       "t": "overexploration"
+      },
+      {
+       "l": "c",
+       "t": "competence trap"
+      },
+      {
+       "l": "d",
+       "t": "overexploitation"
+      }
+     ],
+     "correct": [
+      "b"
+     ],
+     "note": "",
+     "topic": "t_l5",
+     "kind": "situational",
+     "fmt": "blank",
+     "explanation": "Scrapping rules, experimenting and creating chaos is too much exploration (renewal trap). Ossification, the competence trap and overexploitation describe the opposite: too much exploitation.",
+     "source": "Volberda et al. (2024), Ch. 17 – exploration vs. exploitation; Lecture 5",
+     "origin": "Resit 2021"
+    },
+    {
+     "num": 24,
+     "qid": "R21-24",
+     "stem": "A primary objective of corporate governance is to ____.",
+     "options": [
+      {
+       "l": "a",
+       "t": "determine and control the strategic direction of an organization, so that the top executives are focused on maximizing corporate profits"
+      },
+      {
+       "l": "b",
+       "t": "ensure that the interests of top-level managers are aligned with the interests of shareholders"
+      },
+      {
+       "l": "c",
+       "t": "lobby legislators to pass laws that are aligned with the organization's interests"
+      },
+      {
+       "l": "d",
+       "t": "resolve conflicts of interests among corporate employees"
+      }
+     ],
+     "correct": [
+      "b"
+     ],
+     "note": "Already in the app as Mock 2024-25 Q14 – not repeated in learning mode.",
+     "topic": "t_l4",
+     "kind": "concept",
+     "fmt": "blank",
+     "explanation": "Corporate governance addresses the agency problem from the separation of ownership and control. Same question as Mock 2024-25 Q14.",
+     "source": "Volberda et al. (2024), Ch. 3 – agency problem; Lecture 4",
+     "origin": "Resit 2021",
+     "noLearn": true
+    },
+    {
+     "num": 25,
+     "qid": "R21-25",
+     "stem": "Virgin Group successfully transfers its marketing core competence across airlines, cosmetics, music, drinks, mobile phones, health clubs and a number of other businesses. Virgin follows a ____ diversification corporate strategy.",
+     "options": [
+      {
+       "l": "a",
+       "t": "dominant business"
+      },
+      {
+       "l": "b",
+       "t": "related constrained"
+      },
+      {
+       "l": "c",
+       "t": "related linked"
+      },
+      {
+       "l": "d",
+       "t": "unrelated"
+      }
+     ],
+     "correct": [
+      "c"
+     ],
+     "note": "",
+     "topic": "t_l4",
+     "kind": "situational",
+     "fmt": "blank",
+     "explanation": "Related linked firms mainly transfer skills and competencies between otherwise different businesses, without sharing activities. Related constrained firms share activities and resources. Virgin transfers its marketing competence (and brand) across very different industries.",
+     "source": "Volberda et al. (2024), Ch. 11 Table 11.2 and Ch. 12 – activity sharing vs. skill transfer; Lecture 4",
+     "origin": "Resit 2021"
+    }
+   ]
+  },
+  {
    "id": "resit",
    "label": "Resit Exam (older)",
    "source": "35 of 48 questions (only topics still in the course) · no official answer key, answers worked out from the book",
@@ -7250,6 +7857,40 @@ window.ANATOMIE_DATA = {
      "reviewFlag": "Practice question written by Claude from the book and slides – not from the lecturer."
     },
     {
+     "num": "R21-20",
+     "qid": "R21-20",
+     "stem": "The Greenleaf Academy of Fine Arts states in its brochure that \"Greenleaf intends to become the dominant institution in the nation teaching traditional aesthetic values in traditional artistic media targeting both traditional and non-traditional students\". This pronouncement is most precisely a statement of organizational ____.",
+     "options": [
+      {
+       "l": "a",
+       "t": "values"
+      },
+      {
+       "l": "b",
+       "t": "mission"
+      },
+      {
+       "l": "c",
+       "t": "vision"
+      },
+      {
+       "l": "d",
+       "t": "culture"
+      }
+     ],
+     "correct": [
+      "b"
+     ],
+     "note": "",
+     "topic": "t_l1",
+     "kind": "situational",
+     "fmt": "blank",
+     "explanation": "The official key says mission. The statement specifies what the academy does (teaching traditional aesthetic values in traditional media) and for whom (traditional and non-traditional students) – the core of a mission: what is our business and whom do we serve. The words 'intends to become the dominant institution' sound like a vision, which is why C is the tempting distractor. Exam tip: once a statement names the activity and the target customers, read it as a mission.",
+     "source": "Volberda et al. (2024), Ch. 2 – mission and vision; Lecture 1",
+     "origin": "Resit 2021",
+     "reviewFlag": "Official key says mission, although “intends to become the dominant institution” sounds like a vision."
+    },
+    {
      "num": "RS-13",
      "qid": "RS-13",
      "stem": "All of the following are assumptions of the industrial organization (I/O) model EXCEPT",
@@ -8398,6 +9039,105 @@ window.ANATOMIE_DATA = {
      "source": "Volberda et al. (2024), Ch. 8 – value chain and outsourcing; Lecture 2",
      "origin": "Practice Mock B (Claude)",
      "reviewFlag": "Practice question written by Claude from the book and slides – not from the lecturer."
+    },
+    {
+     "num": "R21-09",
+     "qid": "R21-09",
+     "stem": "According to the article written by Porter (1996), managers should configure activities in such ways that they are integrally related and can't be imitated without significant trade-offs. This is most precisely a description of ____.",
+     "options": [
+      {
+       "l": "a",
+       "t": "operational effectiveness"
+      },
+      {
+       "l": "b",
+       "t": "strategic positioning"
+      },
+      {
+       "l": "c",
+       "t": "activity fit"
+      },
+      {
+       "l": "d",
+       "t": "the value chain approach"
+      }
+     ],
+     "correct": [
+      "c"
+     ],
+     "note": "",
+     "topic": "t_l2",
+     "kind": "concept",
+     "fmt": "blank",
+     "explanation": "Fit among activities makes a strategy hard to copy: rivals would have to imitate the whole interlocking system, not single activities. The book distinguishes first-order (consistency), second-order (reinforcing) and third-order fit (optimization of effort).",
+     "source": "Volberda et al. (2024), Ch. 8 – linkages and activity fit; Ch. 1 (Porter, 1996); Lecture 2",
+     "origin": "Resit 2021"
+    },
+    {
+     "num": "R21-13",
+     "qid": "R21-13",
+     "stem": "Competencies can turn into core rigidities when companies ____.",
+     "options": [
+      {
+       "l": "a",
+       "t": "become too reliant on external resources"
+      },
+      {
+       "l": "b",
+       "t": "fully integrate internal and external resources"
+      },
+      {
+       "l": "c",
+       "t": "become unwilling to adjust to external changes"
+      },
+      {
+       "l": "d",
+       "t": "lose their ability to learn and end up trapped with what mattered in the past"
+      }
+     ],
+     "correct": [
+      "d"
+     ],
+     "note": "",
+     "topic": "t_l2",
+     "kind": "concept",
+     "fmt": "blank",
+     "explanation": "Core rigidities arise when a firm depends too much on competencies that brought past success and stops renewing them. It is a learning trap rooted in the past, not simple unwillingness.",
+     "source": "Volberda et al. (2024), Ch. 8 – core competencies and core rigidities; Lecture 5",
+     "origin": "Resit 2021"
+    },
+    {
+     "num": "R21-22",
+     "qid": "R21-22",
+     "stem": "Value chain analysis is a tool used to ____.",
+     "options": [
+      {
+       "l": "a",
+       "t": "analyze a firm's external environment for value-creating opportunities"
+      },
+      {
+       "l": "b",
+       "t": "analyze a firm's primary and support activities in isolation from influences of the external environment"
+      },
+      {
+       "l": "c",
+       "t": "understand the parts/activities of the firm that create value and those that do not"
+      },
+      {
+       "l": "d",
+       "t": "identify the firm's core competencies in each of the primary activities of the firm"
+      }
+     ],
+     "correct": [
+      "c"
+     ],
+     "note": "",
+     "topic": "t_l2",
+     "kind": "concept",
+     "fmt": "blank",
+     "explanation": "Value chain analysis shows where value is created or lost in the firm's activities, so it can decide what to emphasize, de-emphasize or outsource.",
+     "source": "Volberda et al. (2024), Ch. 8 – Porter's value chain; Lecture 2",
+     "origin": "Resit 2021"
     },
     {
      "num": "RS-02",
@@ -9587,6 +10327,39 @@ window.ANATOMIE_DATA = {
      "reviewFlag": "Practice question written by Claude from the book and slides – not from the lecturer."
     },
     {
+     "num": "R21-15",
+     "qid": "R21-15",
+     "stem": "Ikea offers young customers a selection of home furnishings featuring good design, function, and acceptable quality at low prices. Ikea is using which business level strategy?",
+     "options": [
+      {
+       "l": "a",
+       "t": "Cost leadership"
+      },
+      {
+       "l": "b",
+       "t": "Focused cost leadership"
+      },
+      {
+       "l": "c",
+       "t": "Differentiation"
+      },
+      {
+       "l": "d",
+       "t": "Focused differentiation"
+      }
+     ],
+     "correct": [
+      "b"
+     ],
+     "note": "",
+     "topic": "t_l3",
+     "kind": "situational",
+     "fmt": "single",
+     "explanation": "IKEA serves a narrow target (customers willing to assemble furniture themselves for lower prices) with a low-cost offer: focused cost leadership. The book uses IKEA as its example of this strategy.",
+     "source": "Volberda et al. (2024), Ch. 10 – focus strategies (IKEA example); Lecture 3",
+     "origin": "Resit 2021"
+    },
+    {
      "num": "RS-17",
      "qid": "RS-17",
      "stem": "First movers are",
@@ -10635,6 +11408,105 @@ window.ANATOMIE_DATA = {
      "reviewFlag": "Practice question written by Claude from the book and slides – not from the lecturer."
     },
     {
+     "num": "R21-04",
+     "qid": "R21-04",
+     "stem": "Monitoring by shareholders is usually accomplished through ____.",
+     "options": [
+      {
+       "l": "a",
+       "t": "management consultants"
+      },
+      {
+       "l": "b",
+       "t": "government auditors"
+      },
+      {
+       "l": "c",
+       "t": "the firm's top managers"
+      },
+      {
+       "l": "d",
+       "t": "the board of directors"
+      }
+     ],
+     "correct": [
+      "d"
+     ],
+     "note": "",
+     "topic": "t_l4",
+     "kind": "concept",
+     "fmt": "blank",
+     "explanation": "The board of directors is elected to act in the owners' interests by formally monitoring and controlling top management. Top managers are the ones being monitored.",
+     "source": "Volberda et al. (2024), Ch. 3 – board of directors; Lecture 4",
+     "origin": "Resit 2021"
+    },
+    {
+     "num": "R21-21",
+     "qid": "R21-21",
+     "stem": "In 2012 Apple acquired AuthenTec, a company that makes the touch ID fingerprint sensors for previous generations of iPhones. How is this strategic move called?",
+     "options": [
+      {
+       "l": "a",
+       "t": "Vertical integration"
+      },
+      {
+       "l": "b",
+       "t": "Horizontal integration"
+      },
+      {
+       "l": "c",
+       "t": "Multipoint competition"
+      },
+      {
+       "l": "d",
+       "t": "Customization"
+      }
+     ],
+     "correct": [
+      "a"
+     ],
+     "note": "",
+     "topic": "t_l4",
+     "kind": "situational",
+     "fmt": "single",
+     "explanation": "AuthenTec supplied a component for Apple's products. Buying a supplier means moving into an earlier stage of the value chain: (backward) vertical integration.",
+     "source": "Volberda et al. (2024), Ch. 11 – vertical integration; Lecture 4",
+     "origin": "Resit 2021"
+    },
+    {
+     "num": "R21-25",
+     "qid": "R21-25",
+     "stem": "Virgin Group successfully transfers its marketing core competence across airlines, cosmetics, music, drinks, mobile phones, health clubs and a number of other businesses. Virgin follows a ____ diversification corporate strategy.",
+     "options": [
+      {
+       "l": "a",
+       "t": "dominant business"
+      },
+      {
+       "l": "b",
+       "t": "related constrained"
+      },
+      {
+       "l": "c",
+       "t": "related linked"
+      },
+      {
+       "l": "d",
+       "t": "unrelated"
+      }
+     ],
+     "correct": [
+      "c"
+     ],
+     "note": "",
+     "topic": "t_l4",
+     "kind": "situational",
+     "fmt": "blank",
+     "explanation": "Related linked firms mainly transfer skills and competencies between otherwise different businesses, without sharing activities. Related constrained firms share activities and resources. Virgin transfers its marketing competence (and brand) across very different industries.",
+     "source": "Volberda et al. (2024), Ch. 11 Table 11.2 and Ch. 12 – activity sharing vs. skill transfer; Lecture 4",
+     "origin": "Resit 2021"
+    },
+    {
      "num": "RS-05",
      "qid": "RS-05",
      "stem": "As ownership of the corporation is diffused, shareholders' ability to monitor managerial decisions",
@@ -11513,6 +12385,204 @@ window.ANATOMIE_DATA = {
      "source": "Volberda et al. (2024), Ch. 15 – invention, innovation, imitation; Lecture 5",
      "origin": "Practice Mock B (Claude)",
      "reviewFlag": "Practice question written by Claude from the book and slides – not from the lecturer."
+    },
+    {
+     "num": "R21-03",
+     "qid": "R21-03",
+     "stem": "The types of isomorphism exhibited by firms include all EXCEPT?",
+     "options": [
+      {
+       "l": "a",
+       "t": "Coercive"
+      },
+      {
+       "l": "b",
+       "t": "Absorptive"
+      },
+      {
+       "l": "c",
+       "t": "Normative"
+      },
+      {
+       "l": "d",
+       "t": "Mimetic"
+      }
+     ],
+     "correct": [
+      "b"
+     ],
+     "note": "",
+     "topic": "t_l5",
+     "kind": "concept",
+     "fmt": "except",
+     "explanation": "Institutional theory distinguishes coercive (regulation), normative (professional norms) and mimetic (imitation) isomorphism. 'Absorptive' comes from absorptive capacity, a learning-theory concept.",
+     "source": "Volberda et al. (2024), Ch. 17 – institutional theory; Lecture 5",
+     "origin": "Resit 2021"
+    },
+    {
+     "num": "R21-07",
+     "qid": "R21-07",
+     "stem": "____ ambidexterity finds an organizational unit alternating between long periods of exploitation and short bursts of exploration.",
+     "options": [
+      {
+       "l": "a",
+       "t": "Contextual"
+      },
+      {
+       "l": "b",
+       "t": "Structural"
+      },
+      {
+       "l": "c",
+       "t": "Cyclical"
+      },
+      {
+       "l": "d",
+       "t": "Reciprocal"
+      }
+     ],
+     "correct": [
+      "c"
+     ],
+     "note": "",
+     "topic": "t_l5",
+     "kind": "concept",
+     "fmt": "blank",
+     "explanation": "Cyclical ambidexterity = sequential pursuit of exploitation and exploration within the same unit over time. Contextual = simultaneous in the same unit, structural = simultaneous in separate units, reciprocal = sequential across hierarchical levels or functions.",
+     "source": "Volberda et al. (2024), Ch. 17 – balancing modes; Lecture 5",
+     "origin": "Resit 2021"
+    },
+    {
+     "num": "R21-12",
+     "qid": "R21-12",
+     "stem": "FuturisticCo. assigned a new CEO who wants to give a new direction to the company to improve its internal processes. However, the new CEO struggles a lot to move the company into a new direction as there are not enough resources to explore new opportunities for the company. How is this phenomenon called?",
+     "options": [
+      {
+       "l": "a",
+       "t": "Isomorphism"
+      },
+      {
+       "l": "b",
+       "t": "Organizational inertia"
+      },
+      {
+       "l": "c",
+       "t": "Organizational slack"
+      },
+      {
+       "l": "d",
+       "t": "Absorptive capacity"
+      }
+     ],
+     "correct": [
+      "c"
+     ],
+     "note": "",
+     "topic": "t_l5",
+     "kind": "situational",
+     "fmt": "single",
+     "explanation": "The stem points to missing spare resources for exploration. In behavioural theory, strategic renewal is driven by organizational slack (excess resources) that can be allocated to new capabilities; without slack, renewal stalls. Organizational inertia (resistance to change) is the main alternative reading.",
+     "source": "Volberda et al. (2024), Ch. 17 – behavioural theory, slack; Lecture 5",
+     "origin": "Resit 2021"
+    },
+    {
+     "num": "R21-14",
+     "qid": "R21-14",
+     "stem": "One example of an open innovation principle is?",
+     "options": [
+      {
+       "l": "a",
+       "t": "The smart people in our field work for us"
+      },
+      {
+       "l": "b",
+       "t": "If we create the most and best in the industry, we will win"
+      },
+      {
+       "l": "c",
+       "t": "If we discover it ourselves, we will get it to market first"
+      },
+      {
+       "l": "d",
+       "t": "If we make the best use of internal and external ideas, we will win"
+      }
+     ],
+     "correct": [
+      "d"
+     ],
+     "note": "",
+     "topic": "t_l5",
+     "kind": "concept",
+     "fmt": "single",
+     "explanation": "Open innovation (Chesbrough) relies on knowledge flows across the firm's boundaries: combine internal and external ideas. The other three are closed-innovation principles.",
+     "source": "Volberda et al. (2024), Ch. 15 – open innovation, crowdsourcing; Lecture 5",
+     "origin": "Resit 2021"
+    },
+    {
+     "num": "R21-16",
+     "qid": "R21-16",
+     "stem": "When an existing firm creates a new venture or develops an innovation, it is said to be engaging in ____.",
+     "options": [
+      {
+       "l": "a",
+       "t": "entrepreneurial revitalization"
+      },
+      {
+       "l": "b",
+       "t": "transformational leadership"
+      },
+      {
+       "l": "c",
+       "t": "R&D"
+      },
+      {
+       "l": "d",
+       "t": "corporate entrepreneurship"
+      }
+     ],
+     "correct": [
+      "d"
+     ],
+     "note": "",
+     "topic": "t_l5",
+     "kind": "concept",
+     "fmt": "blank",
+     "explanation": "Corporate entrepreneurship is entrepreneurship within an established company: creating new ventures or innovations from inside the firm.",
+     "source": "Volberda et al. (2024), Ch. 15 – corporate entrepreneurship; Lecture 5",
+     "origin": "Resit 2021"
+    },
+    {
+     "num": "R21-23",
+     "qid": "R21-23",
+     "stem": "The early days of Apple Computer involved the legend of three kids (Steve Jobs, Steve Wozniak and Ronald Wayne) in a garage inventing a computer and then building a company where the old corporate rules were scrapped, but which also fostered chaos and conflict. This could be described as an example of ____.",
+     "options": [
+      {
+       "l": "a",
+       "t": "ossification"
+      },
+      {
+       "l": "b",
+       "t": "overexploration"
+      },
+      {
+       "l": "c",
+       "t": "competence trap"
+      },
+      {
+       "l": "d",
+       "t": "overexploitation"
+      }
+     ],
+     "correct": [
+      "b"
+     ],
+     "note": "",
+     "topic": "t_l5",
+     "kind": "situational",
+     "fmt": "blank",
+     "explanation": "Scrapping rules, experimenting and creating chaos is too much exploration (renewal trap). Ossification, the competence trap and overexploitation describe the opposite: too much exploitation.",
+     "source": "Volberda et al. (2024), Ch. 17 – exploration vs. exploitation; Lecture 5",
+     "origin": "Resit 2021"
     },
     {
      "num": "RS-12",

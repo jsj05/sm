@@ -492,8 +492,8 @@ const APP = {
   },
   buildExamList(){
     const list=document.getElementById('examList');list.innerHTML='';
-    const EXORDER=['mock2627','lecture','practiceA','practiceB','mock2425','resit'];
-    const NEW_EXAMS=['practiceA','practiceB'];
+    const EXORDER=['mock2627','lecture','practiceA','practiceB','mock2425','resit2021','resit'];
+    const NEW_EXAMS=['resit2021'];
     const exams=this.data.exams
       .filter(ex=>this.tier>=2||!PLUS_EXAMS.includes(ex.id))
       .sort((a,b)=>{
