@@ -224,6 +224,53 @@ body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Hel
 .pb.high i{background:var(--green);} .pb.high b{color:var(--green);}
 @media(max-width:1100px){.cats{grid-template-columns:1fr;}}
 @media(max-width:600px){.cat td{padding:7px 8px;}.cat td.p{width:auto;}.pb .tr{display:none;}}
+
+/* ===== Phone layout ===== */
+@media(max-width:700px){
+  .top{padding:12px 14px !important;align-items:center;}
+  .top .brand{font-size:13px;}
+  .top .right{gap:10px;}
+  .tum-logo{display:none;}
+  .wrap{padding:8px 14px 60px;}
+  .prac-wrap{padding:0 14px 60px;}
+  .page-title{font-size:20px;margin:4px 0 12px;}
+  .breadcrumb{margin:10px 0 2px;font-size:13px;}
+  .card{padding:18px 16px;}
+  .opts-row{gap:10px;flex-direction:column;}
+  .exam-row{flex-direction:column;align-items:stretch;gap:10px;padding:12px 14px;}
+  .exam-row .btn{width:100%;}
+  .qbox{padding:16px 14px;}
+  .qstem{font-size:15.5px;}
+  .opt{padding:12px 4px;}
+  .ctx .ctx-body{max-height:40vh;}
+  .footer-nav{position:sticky;bottom:0;background:#fff;padding:10px 0;margin-top:14px;gap:10px;z-index:5;}
+  .footer-nav .btn{flex:1;}
+  .layout{gap:12px;}
+  .qinfo{order:-1 !important;display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:8px 12px;}
+  .qinfo .fno,.qinfo .lbl,.qinfo .pts{margin:0;}
+  .qinfo .pts{display:none;}
+  .tile{width:32px;height:32px;}
+  .summary{padding:16px;}
+  .summary .score{font-size:26px;}
+  .rev-q{padding:12px 14px;}
+  .fs-dashboard{padding:14px;gap:14px;}
+  .fs-pie{width:70px;height:70px;}
+  .fs-workspace{grid-template-columns:minmax(0,1fr);gap:12px;}
+  .fs-workspace>*{min-width:0;}
+  .fs-dashboard>*{min-width:0;}
+  .fs-sidebar{padding:8px;}
+  .fs-sidebar h3{display:none;}
+  #fsSidebar{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;}
+  .fs-nav-item{flex:0 0 auto;max-width:220px;margin:0;border:1px solid var(--line);font-size:12.5px;}
+  .fs-setup-card{padding:16px;}
+  .fs-setup-grid{gap:8px;margin:14px 0 16px;}
+  .fs-setup-tile{padding:12px 10px;}
+  .fs-setup-tile-top{font-size:12px;padding-right:18px;}
+  .fs-setup-tile input{top:10px;right:8px;}
+  .fs-setup-tile-count{font-size:24px;}
+  #fsStartBtn{width:100%;}
+  .fs-play-count span{display:none;}
+}
 </style>
 </head>
 <body>
